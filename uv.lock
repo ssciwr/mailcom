@@ -1081,15 +1081,16 @@ wheels = [
 
 [[package]]
 name = "eml-parser"
-version = "3.0.0"
+version = "3.0.6"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "charset-normalizer" },
     { name = "publicsuffixlist" },
     { name = "python-dateutil" },
 ]
+sdist = { url = "https://files.pythonhosted.org/packages/e8/16/88935d316f264d7937a28aff2f3ffd14aab6d564e0066ac4f3e1e9f3c6f4/eml_parser-3.0.6.tar.gz", hash = "sha256:9c6fa0ff51534b3730ac36270cc75ccef11e2cff6b1de0395228f055a0135f56", size = 46041, upload-time = "2026-09-29T12:07:55.145Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f1/83/7a496ee99e028bb46173793f097ca6660cfd60ae7afcf3873f55cfe82052/eml_parser-3.0.0-py3-none-any.whl", hash = "sha256:f6304907d95289ae07b164bd49f8914c1570048c69b267ffc9dca00460be5a30", size = 34709, upload-time = "2026-03-03T15:01:27.429Z" },
+    { url = "https://files.pythonhosted.org/packages/1f/43/958baff92a31819a3c28c7f6586898c9ee864bfd99d042981fccfdb7d437/eml_parser-3.0.6-py3-none-any.whl", hash = "sha256:99e9b9b687b13ebe43b09741153f3a14c45067d393d88679ef31cf21061c1774", size = 35575, upload-time = "2026-09-29T12:07:53.79Z" },
 ]
 
 [[package]]
